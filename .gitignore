@@ -1,0 +1,33 @@
+# ============================
+# React (Frontend - votingapp)
+# ============================
+votingapp/node_modules/
+votingapp/build/
+votingapp/.env
+votingapp/.cache/
+
+# ============================
+# .NET Core (Backend - OnlineVoting)
+# ============================
+OnlineVoting/bin/
+OnlineVoting/obj/
+OnlineVoting/*.db
+OnlineVoting/appsettings.Development.json
+
+# ============================
+# Logs & System Files
+# ============================
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# ============================
+# IDE / Editor Settings
+# ============================
+.vscode/
+.idea/
+*.user
+*.suo
+*.vs

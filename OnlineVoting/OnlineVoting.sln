@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineVoting", "OnlineVoting\OnlineVoting.csproj", "{BD2882A3-2E8A-4D9F-AC61-6C9C83D595A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD2882A3-2E8A-4D9F-AC61-6C9C83D595A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD2882A3-2E8A-4D9F-AC61-6C9C83D595A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD2882A3-2E8A-4D9F-AC61-6C9C83D595A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD2882A3-2E8A-4D9F-AC61-6C9C83D595A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85D7BADD-847C-45A8-9636-4A6E246F7371}
+	EndGlobalSection
+EndGlobal
